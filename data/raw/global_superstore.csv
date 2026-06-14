@@ -1,0 +1,7 @@
+Order ID,Order Date,Ship Date,Ship Mode,Customer Name,Segment,City,State,Postal Code,Region,Sales,Quantity,Discount,Profit
+101000,2023-01-05,2023-01-10,Second Class,John Doe,Consumer,New York,NY,10001,East,200.50,2,0.1,50.25
+101001,01/07/2023,01/09/2023,Standard Class,Jane Smith,Corporate,Los Angeles,CA,90001,West,150.00,1,0.0,20.00
+101002,,01/12/2023,Standard Class,,Consumer,Chicago,IL,60601,Central,300.00,3,0.2,60.00
+101003,2023-02-01,2023-02-03,First Class,Emily Davis,Home Office,Houston,TX,77001,South, ,2,0.05,25.00
+101000,2023-01-05,2023-01-10,Second Class,John Doe,Consumer,New York,NY,10001,East,200.50,2,0.1,50.25
+
